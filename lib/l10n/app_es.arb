@@ -1,0 +1,18 @@
+{
+  "helloWorld": "Hola Mundo",
+  "@helloWorld": {
+    "description": "Esto es para programadores principiantes"
+  },
+  "welcomeBack": "Bienvenido de nuevo",
+  "signInToContinue": "Inicia sesión para continuar",
+  "forgotPassword": "¿Olvidaste tu contraseña?",
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+  "login": "Iniciar sesión",
+  "or": "O",
+  "continueWithGoogle": "Continuar con Google",
+  "continueWithFacebook": "Continuar con Facebook",
+  "continueWithTwitter": "Continuar con Gorjeo",
+  "dontHaveAnAccount": "¿No tienes una cuenta?",
+  "signUp": "Regístrate"
+}

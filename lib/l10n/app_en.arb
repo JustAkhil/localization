@@ -1,0 +1,18 @@
+{
+    "helloWorld":"Hello World",
+    "@helloWorld":{
+    "description":"This is for entry level programmers"
+    },
+    "welcomeBack":"Welcome Back",
+    "signInToContinue":"sign in to continue",
+    "forgotPassword":"Forgot Password?",
+    "email":"Email",
+    "password":"Password",
+    "login":"Login",
+    "or":"OR",
+    "continueWithGoogle":"Continue with Google",
+    "continueWithFacebook":"Continue with Facebook",
+    "continueWithTwitter":"Continue with Twitter",
+    "dontHaveAnAccount":"Don't have an account?",
+    "signUp":"Sign Up"
+}

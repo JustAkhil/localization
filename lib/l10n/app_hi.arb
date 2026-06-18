@@ -1,0 +1,18 @@
+{
+  "helloWorld": "नमस्ते दुनिया",
+  "@helloWorld": {
+    "description": "यह शुरुआती प्रोग्रामर के लिए है"
+  },
+  "welcomeBack": "वापसी पर स्वागत है",
+  "signInToContinue": "जारी रखने के लिए साइन इन करें",
+  "forgotPassword": "पासवर्ड भूल गए?",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+  "login": "लॉगिन",
+  "or": "या",
+  "continueWithGoogle": "गूगल के साथ जारी रखें",
+  "continueWithFacebook": "फेसबुक के साथ जारी रखें",
+  "continueWithTwitter": "ट्विटर के साथ जारी रखें",
+  "dontHaveAnAccount": "क्या आपका खाता नहीं है?",
+  "signUp": "साइन अप करें"
+}
